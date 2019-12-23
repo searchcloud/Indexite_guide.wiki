@@ -25,3 +25,35 @@ It controls infrastructure aspect of the server, such as which port to open, whi
   ]
 } 
 ```
+
+### index.json
+It specifies how you want to index the content, such as which data fields should be indexed and which fields should be filtered (or faceted).  Each index folder should have its own index.json file.  You can add index.json in /indexdata folder as the default configuration for all the indexes in /indexdata.  For example
+
+```json
+{
+  "fields": [
+    {
+      "name": "title",
+      "value": "title",
+      "role": "title"
+    },
+    {
+      "name": "description",
+      "value": "description",
+      "role": "body"	
+    },
+    {
+      "name": "pubdate",
+      "value": "pubdate",
+      "role": "pubdate",
+      "filtered": true
+    },
+	{
+      "name": "creator",
+      "value": "creator",
+      "filtered": true
+    }
+  ]
+}
+```
+
