@@ -1,1 +1,0 @@
-You can set up a search server with Indexite
