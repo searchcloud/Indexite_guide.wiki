@@ -57,3 +57,18 @@ It specifies how you want to index the content, such as which data fields should
 }
 ```
 
+Here is an example of the folder structure of indexdata. Each index has its own folder.
+```bash
+.
+├── ...
+├── indexdata
+│   ├── server.json
+│   ├── index.json
+│   ├── tweets
+│   │   ├── tweets.db
+│   │   ├── index.json
+│   ├── facebook
+│   │   ├── facebook.db
+│   │   ├── index.json
+│   └── ...
+└── ...
