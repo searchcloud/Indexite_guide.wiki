@@ -11,4 +11,35 @@ Index.Search("select * from tweets where keyword ='first'", rw);
 ```
 
 ## Implementation through Docker
-Create server.json and index.json on "/indexdata" folder  
+Create server.json on "/indexdata" folder and index.json on "/indexdata/tweets" folder.
+
+Below is the server.json for this example
+```json
+{
+  "dbpath": "/indexdata",
+  "nodetype": "standalone",
+  "port": 8001,
+  "indexes": [
+    { "name": "tweets" }
+  ]
+} 
+```
+
+Below is the index.json for this example
+```json
+{
+  "fields": [
+    {
+      "name": "title",
+      "value": "title",
+      "role": "title"
+    },
+    {
+      "name": "creator",
+      "value": "creator",
+      "filtered": true
+    }
+  ]
+}
+```
+
